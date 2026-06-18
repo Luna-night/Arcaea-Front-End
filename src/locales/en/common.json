@@ -1,0 +1,145 @@
+{
+  "meta": {
+    "title": "Atlas",
+    "description": "A multilingual, high-contrast editorial site template built for fast expansion."
+  },
+  "nav": {
+    "home": "Home",
+    "features": "Features",
+    "resources": "Resources",
+    "contact": "Contact"
+  },
+  "language": {
+    "label": "Language",
+    "en": "English",
+    "ja": "Japanese",
+    "ko": "Korean"
+  },
+  "theme": {
+    "toggle": "Toggle theme"
+  },
+  "actions": {
+    "learnMore": "Learn more",
+    "contactUs": "Contact us",
+    "copy": "Copy",
+    "copied": "Copied",
+    "openEmail": "Open email"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "International-ready frontend",
+      "title": "One structure. Three languages. Zero friction.",
+      "subtitle": "Switch EN / 日本語 / 한국어 instantly, keep your place, and ship new locales without rewriting pages."
+    },
+    "highlights": {
+      "title": "What this template optimizes for",
+      "items": [
+        {
+          "title": "Fast i18n expansion",
+          "desc": "A clean translation key strategy with predictable namespaces."
+        },
+        {
+          "title": "Editorial layout system",
+          "desc": "A strong grid, bold typography, and strict spacing rhythm."
+        },
+        {
+          "title": "Accessible by default",
+          "desc": "Keyboard-first interactions and focus styles that look intentional."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Ready to localize your next launch?",
+      "subtitle": "Use this as a starting point and swap in your real content later."
+    }
+  },
+  "features": {
+    "title": "Features",
+    "subtitle": "A small surface area, designed to scale.",
+    "sections": [
+      {
+        "title": "Language detection + persistence",
+        "points": [
+          "Detects browser language (EN/JA/KO) and falls back to English.",
+          "Remembers user choice in localStorage.",
+          "Updates the <html lang> attribute automatically."
+        ]
+      },
+      {
+        "title": "Consistent information architecture",
+        "points": [
+          "Same sections across locales.",
+          "Translation keys stay stable as content evolves.",
+          "Easy to add a 4th / 5th language later."
+        ]
+      },
+      {
+        "title": "Performance-conscious visuals",
+        "points": [
+          "CSS-driven textures and grids instead of heavy images.",
+          "Motion is restrained and readable.",
+          "Responsive, desktop-first composition."
+        ]
+      }
+    ]
+  },
+  "resources": {
+    "title": "Resources",
+    "subtitle": "FAQ and quick reference.",
+    "searchPlaceholder": "Search questions, tags, or keywords…",
+    "empty": "No results. Try a shorter keyword.",
+    "faq": {
+      "a11yLabel": "Frequently asked questions",
+      "items": {
+        "i18n": {
+          "q": "How do we add a new language?",
+          "a": "Create a new locale file, register it in the i18n resources, and add an option in the language switcher."
+        },
+        "keys": {
+          "q": "What if a translation key is missing?",
+          "a": "The app falls back to English. If it still cannot resolve, it will display the key so missing entries are obvious."
+        },
+        "seo": {
+          "q": "Does this handle SEO for multiple languages?",
+          "a": "It provides a sensible baseline for titles and meta descriptions per language. For full SEO, consider a framework with SSR/SSG."
+        },
+        "fonts": {
+          "q": "Are the fonts safe for EN/JA/KO?",
+          "a": "Yes. The font stack includes IBM Plex variants and sensible fallbacks to ensure coverage and consistent rhythm."
+        }
+      }
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "No backend required. Use copy + mailto as a reliable fallback.",
+    "cards": {
+      "email": {
+        "title": "Email",
+        "value": "hello@example.com",
+        "hint": "We reply within 1–2 business days."
+      },
+      "timezone": {
+        "title": "Timezone",
+        "value": "Asia/Hong Kong (UTC+8)",
+        "hint": "Include your preferred time window."
+      }
+    },
+    "form": {
+      "title": "Draft an email",
+      "name": "Name",
+      "email": "Email",
+      "message": "Message",
+      "send": "Open in mail app",
+      "validation": {
+        "required": "Required",
+        "email": "Enter a valid email"
+      }
+    }
+  },
+  "notFound": {
+    "title": "Page not found",
+    "subtitle": "The link may be broken, or the page moved.",
+    "back": "Back to home"
+  }
+}

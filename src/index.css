@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  line-height: 1.5;
+  font-weight: 400;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --ink: 12 12 14;
+  --bone: 246 244 238;
+  --mist: 172 176 187;
+  --acid: 190 255 74;
+}
+
+html.dark {
+  --ink: 245 245 247;
+  --bone: 10 10 12;
+  --mist: 170 170 176;
+  --acid: 190 255 74;
+}
+
+body {
+  font-family: theme(fontFamily.sans);
+  background: rgb(var(--bone));
+  color: rgb(var(--ink));
+}
+
+::selection {
+  background: rgb(var(--acid) / 0.75);
+  color: rgb(var(--bone));
+}
